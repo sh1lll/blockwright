@@ -1,0 +1,345 @@
+{
+  "date": "2026-10-23T09:30:41.282Z",
+  "tables": [
+    {
+      "version": "1.21.5–26.1",
+      "other": "xpple-cubiomes",
+      "sameShape": true,
+      "nodes": [
+        9112,
+        9112
+      ],
+      "differingNodes": 0
+    },
+    {
+      "version": "1.21.5–26.1",
+      "other": "seedforge",
+      "sameShape": true,
+      "nodes": [
+        9112,
+        9112
+      ],
+      "differingNodes": 0
+    },
+    {
+      "version": "26.2",
+      "other": "xpple-cubiomes",
+      "sameShape": true,
+      "nodes": [
+        9113,
+        9113
+      ],
+      "differingNodes": 2
+    },
+    {
+      "version": "26.2",
+      "other": "seedforge",
+      "sameShape": true,
+      "nodes": [
+        9113,
+        9113
+      ],
+      "differingNodes": 2
+    },
+    {
+      "version": "26.3",
+      "other": "xpple-cubiomes",
+      "sameShape": false,
+      "nodes": [
+        8018,
+        9113
+      ],
+      "differingNodes": null
+    },
+    {
+      "version": "26.3",
+      "other": "seedforge",
+      "sameShape": false,
+      "nodes": [
+        8018,
+        9113
+      ],
+      "differingNodes": null
+    }
+  ],
+  "biomes": [
+    {
+      "version": "1.21.5",
+      "points": 200000,
+      "disagree": 0
+    },
+    {
+      "version": "26.2",
+      "points": 200000,
+      "disagree": 2
+    },
+    {
+      "version": "26.3",
+      "points": 200000,
+      "disagree": 34
+    }
+  ],
+  "structures": [
+    {
+      "version": "1.21.11",
+      "type": "village",
+      "both": 1422,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "mansion",
+      "both": 30,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "monument",
+      "both": 642,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "desert_pyramid",
+      "both": 79,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "jungle_pyramid",
+      "both": 167,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "swamp_hut",
+      "both": 52,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "igloo",
+      "both": 402,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "pillager_outpost",
+      "both": 213,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "shipwreck",
+      "both": 3743,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "ocean_ruin",
+      "both": 5055,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "buried_treasure",
+      "both": 1793,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "ruined_portal",
+      "both": 4232,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "ancient_city",
+      "both": 360,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "trail_ruins",
+      "both": 656,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "trial_chambers",
+      "both": 5603,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "fortress",
+      "both": 4557,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "1.21.11",
+      "type": "bastion_remnant",
+      "both": 4746,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "village",
+      "both": 1396,
+      "onlyMine": 0,
+      "onlyOther": 1
+    },
+    {
+      "version": "26.3",
+      "type": "mansion",
+      "both": 30,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "monument",
+      "both": 642,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "desert_pyramid",
+      "both": 79,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "jungle_pyramid",
+      "both": 167,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "swamp_hut",
+      "both": 52,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "igloo",
+      "both": 402,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "pillager_outpost",
+      "both": 211,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "shipwreck",
+      "both": 3743,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "ocean_ruin",
+      "both": 5055,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "buried_treasure",
+      "both": 1792,
+      "onlyMine": 0,
+      "onlyOther": 1
+    },
+    {
+      "version": "26.3",
+      "type": "ruined_portal",
+      "both": 4232,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "ancient_city",
+      "both": 360,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "trail_ruins",
+      "both": 656,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "trial_chambers",
+      "both": 5603,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "abandoned_camp",
+      "both": 1750,
+      "onlyMine": 1,
+      "onlyOther": 1
+    },
+    {
+      "version": "26.3",
+      "type": "fortress",
+      "both": 4557,
+      "onlyMine": 0,
+      "onlyOther": 0
+    },
+    {
+      "version": "26.3",
+      "type": "bastion_remnant",
+      "both": 4746,
+      "onlyMine": 0,
+      "onlyOther": 0
+    }
+  ],
+  "arbitration": {
+    "biomeDisagreements": {
+      "cases": 36,
+      "gameSidedWithBlockwright": 18,
+      "gameSidedWithXpple": 18,
+      "note": "26.2: both cases went to Blockwright (an xpple/SeedForge table node points past the end of the array). 26.3: exact climate-distance ties, where the game keeps its previous lookup result, so no stateless library can match every time."
+    },
+    "camps": {
+      "candidates": 200,
+      "xppleFormula": 0.968,
+      "chunkCorner": 0.968,
+      "previousChunkCentre": 0.883,
+      "adopted": "xpple formula (credited in vendor/cubiomes/finders.c)"
+    },
+    "strongholds": "cherry_grove joined #stronghold_biased_to in 1.21.9 (upstream PR #141; confirmed in the 1.21.8 and 1.21.11 jars) — Blockwright had it at 26.1; fixed."
+  }
+}

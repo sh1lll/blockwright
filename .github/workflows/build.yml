@@ -1,0 +1,53 @@
+# Builds and smoke-tests the downloadable app on every platform. Run it from the Actions tab
+# or by pushing a v* tag; the archives are uploaded as workflow artifacts and published to
+# the public sh1lll/blockwright repo as a release.
+name: Build app
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-15, target: macos-arm64 }
+          - { os: macos-15-intel, target: macos-x64 }
+          - { os: windows-latest, target: windows-x64 }
+          - { os: ubuntu-22.04, target: linux-x64 }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Build engines (MinGW)
+        if: runner.os == 'Windows'
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          install: mingw-w64-x86_64-gcc make findutils
+      - if: runner.os == 'Windows'
+        shell: msys2 {0}
+        run: make -C engine all CC=gcc EXE=.exe STATIC=-static
+
+      - name: Build app
+        run: node build/build.mjs
+        env:
+          BLOCKWRIGHT_SKIP_MAKE: ${{ runner.os == 'Windows' && '1' || '' }}
+      - name: Smoke test
+        run: node build/smoke-test.mjs
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blockwright-${{ matrix.target }}
+          path: |
+            dist/*.zip
+            dist/*.tar.gz
+          if-no-files-found: error

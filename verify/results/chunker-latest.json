@@ -1,0 +1,142 @@
+{
+  "cases": [
+    {
+      "name": "build Java 1.21.3 source",
+      "ok": true
+    },
+    {
+      "name": "Java 1.21.3 → Bedrock 1.26.50 (Chunker)",
+      "ok": true,
+      "validation": {
+        "server": "bedrock 1.26.52.3",
+        "loaded": true,
+        "errors": [],
+        "ok": true
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block 0 is cherry_log",
+            "reply": "[2026-10-23 19:24:27:851 INFO] Successfully found the block at 0,150,0.",
+            "pass": true
+          },
+          {
+            "name": "block 1 is oak_stairs",
+            "reply": "[2026-10-23 19:24:30:836 INFO] Successfully found the block at 1,150,0.",
+            "pass": true
+          },
+          {
+            "name": "block 2 is glass",
+            "reply": "[2026-10-23 19:24:33:826 INFO] Successfully found the block at 2,150,0.",
+            "pass": true
+          },
+          {
+            "name": "block 3 is stone_bricks",
+            "reply": "[2026-10-23 19:24:36:845 INFO] Successfully found the block at 3,150,0.",
+            "pass": true
+          },
+          {
+            "name": "block 4 is copper_block",
+            "reply": "[2026-10-23 19:24:39:836 INFO] Successfully found the block at 4,150,0.",
+            "pass": true
+          },
+          {
+            "name": "block 6 is chest",
+            "reply": "[2026-10-23 19:24:42:864 INFO] Successfully found the block at 6,150,0.",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "Java 1.21.3 → Java 1.16.5 (Chunker, below 1.18)",
+      "ok": true,
+      "validation": {
+        "server": "1.16.5",
+        "loaded": true,
+        "errors": [],
+        "chunks": 529,
+        "unreadable": 0,
+        "dataVersions": {
+          "2586": 529
+        },
+        "ok": true
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block 1 is minecraft:oak_stairs[facing=east]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 2 is minecraft:glass",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 3 is minecraft:stone_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 0 is minecraft:birch_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps items",
+            "reply": "6, 150, 0 has the following block data: [{Slot: 0b, id: \"minecraft:diamond_sword\", Count: 1b, tag: {Damage: 0, Enchantments: [{lvl: 5s, id: \"minecraft:sharpness\"}]}}, {Slot: 1b, id: \"minecraft:stone\", Count: 64b}]",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "build Bedrock source (official BDS)",
+      "ok": true
+    },
+    {
+      "name": "Bedrock 1.26.50 → Java 1.21.3 (Chunker)",
+      "ok": true,
+      "validation": {
+        "server": "1.21.3",
+        "loaded": true,
+        "errors": [],
+        "chunks": 841,
+        "unreadable": 0,
+        "dataVersions": {
+          "4082": 841
+        },
+        "ok": true
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block 0 is minecraft:cherry_log",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 2 is minecraft:glass",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 3 is minecraft:stone_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block 6 is minecraft:chest",
+            "reply": "Test passed",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    }
+  ]
+}

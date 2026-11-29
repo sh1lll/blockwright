@@ -1,0 +1,19 @@
+# Mojang's server programs and anything generated with them (not redistributable)
+verify/servers/
+verify/worlds/
+tools/bds/
+# Downloaded third-party tools (fetched by the setup steps in README)
+tools/chunker/
+# Other projects' source checked out for cross-checking
+research/
+# Build outputs
+engine/mcseed
+engine/mcextras
+*.o
+# Local runtime files
+node_modules/
+logs/
+*.partial
+.DS_Store
+build/cache/
+dist/

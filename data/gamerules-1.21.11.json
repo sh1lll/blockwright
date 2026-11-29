@@ -1,0 +1,327 @@
+{
+  "source": "Learned from the official 1.21.8 \u2192 1.21.11 upgrader",
+  "mapping": {
+    "minecraft:global_sound_events": {
+      "legacy": "globalSoundEvents",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:tnt_explosion_drop_decay": {
+      "legacy": "tntExplosionDropDecay",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:ender_pearls_vanish_on_death": {
+      "legacy": "enderPearlsVanishOnDeath",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spread_vines": {
+      "legacy": "doVinesSpread",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:elytra_movement_check": {
+      "legacy": "disableElytraMovementCheck",
+      "type": "bool",
+      "invert": true
+    },
+    "minecraft:lava_source_conversion": {
+      "legacy": "lavaSourceConversion",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:command_block_output": {
+      "legacy": "commandBlockOutput",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:forgive_dead_players": {
+      "legacy": "forgiveDeadPlayers",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spawn_mobs": {
+      "legacy": "doMobSpawning",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:tnt_explodes": {
+      "legacy": "tntExplodes",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:fire_spread_radius_around_player": {
+      "legacy": "doFireTick,allowFireTicksAwayFromPlayer",
+      "type": "fire_radius",
+      "note": "128 = defaults, 0 = doFireTick false, -1 = allowFireTicksAwayFromPlayer true (learned from the official upgrader)"
+    },
+    "minecraft:locator_bar": {
+      "legacy": "locatorBar",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:universal_anger": {
+      "legacy": "universalAnger",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:block_explosion_drop_decay": {
+      "legacy": "blockExplosionDropDecay",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:immediate_respawn": {
+      "legacy": "doImmediateRespawn",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:natural_health_regeneration": {
+      "legacy": "naturalRegeneration",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:mob_drops": {
+      "legacy": "doMobLoot",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:fall_damage": {
+      "legacy": "fallDamage",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:entity_drops": {
+      "legacy": "doEntityDrops",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:freeze_damage": {
+      "legacy": "freezeDamage",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:send_command_feedback": {
+      "legacy": "sendCommandFeedback",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spawn_wardens": {
+      "legacy": "doWardenSpawning",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:fire_damage": {
+      "legacy": "fireDamage",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:reduced_debug_info": {
+      "legacy": "reducedDebugInfo",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:water_source_conversion": {
+      "legacy": "waterSourceConversion",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:projectiles_can_break_blocks": {
+      "legacy": "projectilesCanBreakBlocks",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:show_advancement_messages": {
+      "legacy": "announceAdvancements",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:drowning_damage": {
+      "legacy": "drowningDamage",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:raids": {
+      "legacy": "disableRaids",
+      "type": "bool",
+      "invert": true
+    },
+    "minecraft:advance_weather": {
+      "legacy": "doWeatherCycle",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:mob_explosion_drop_decay": {
+      "legacy": "mobExplosionDropDecay",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:advance_time": {
+      "legacy": "doDaylightCycle",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:show_death_messages": {
+      "legacy": "showDeathMessages",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:block_drops": {
+      "legacy": "doTileDrops",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spawn_phantoms": {
+      "legacy": "doInsomnia",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:keep_inventory": {
+      "legacy": "keepInventory",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:player_movement_check": {
+      "legacy": "disablePlayerMovementCheck",
+      "type": "bool",
+      "invert": true
+    },
+    "minecraft:limited_crafting": {
+      "legacy": "doLimitedCrafting",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:mob_griefing": {
+      "legacy": "mobGriefing",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spawn_wandering_traders": {
+      "legacy": "doTraderSpawning",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:log_admin_commands": {
+      "legacy": "logAdminCommands",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spectators_generate_chunks": {
+      "legacy": "spectatorsGenerateChunks",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:spawn_patrols": {
+      "legacy": "doPatrolSpawning",
+      "type": "bool",
+      "invert": false
+    },
+    "minecraft:max_command_sequence_length": {
+      "legacy": "maxCommandChainLength",
+      "type": "int"
+    },
+    "minecraft:players_nether_portal_creative_delay": {
+      "legacy": "playersNetherPortalCreativeDelay",
+      "type": "int"
+    },
+    "minecraft:max_entity_cramming": {
+      "legacy": "maxEntityCramming",
+      "type": "int"
+    },
+    "minecraft:players_sleeping_percentage": {
+      "legacy": "playersSleepingPercentage",
+      "type": "int"
+    },
+    "minecraft:max_snow_accumulation_height": {
+      "legacy": "snowAccumulationHeight",
+      "type": "int"
+    },
+    "minecraft:random_tick_speed": {
+      "legacy": "randomTickSpeed",
+      "type": "int"
+    },
+    "minecraft:players_nether_portal_default_delay": {
+      "legacy": "playersNetherPortalDefaultDelay",
+      "type": "int"
+    },
+    "minecraft:respawn_radius": {
+      "legacy": "spawnRadius",
+      "type": "int"
+    },
+    "minecraft:max_block_modifications": {
+      "legacy": "commandModificationBlockLimit",
+      "type": "int"
+    },
+    "minecraft:max_command_forks": {
+      "legacy": "maxCommandForkCount",
+      "type": "int"
+    }
+  },
+  "legacyDefaults": {
+    "globalSoundEvents": "true",
+    "tntExplosionDropDecay": "false",
+    "enderPearlsVanishOnDeath": "true",
+    "doFireTick": "true",
+    "maxCommandChainLength": "65536",
+    "doVinesSpread": "true",
+    "disableElytraMovementCheck": "false",
+    "lavaSourceConversion": "false",
+    "commandBlockOutput": "true",
+    "forgiveDeadPlayers": "true",
+    "playersNetherPortalCreativeDelay": "0",
+    "doMobSpawning": "true",
+    "maxEntityCramming": "24",
+    "tntExplodes": "true",
+    "allowFireTicksAwayFromPlayer": "false",
+    "locatorBar": "true",
+    "universalAnger": "false",
+    "playersSleepingPercentage": "100",
+    "snowAccumulationHeight": "1",
+    "blockExplosionDropDecay": "true",
+    "doImmediateRespawn": "false",
+    "naturalRegeneration": "true",
+    "doMobLoot": "true",
+    "fallDamage": "true",
+    "doEntityDrops": "true",
+    "randomTickSpeed": "3",
+    "playersNetherPortalDefaultDelay": "80",
+    "spawnRadius": "10",
+    "freezeDamage": "true",
+    "sendCommandFeedback": "true",
+    "doWardenSpawning": "true",
+    "fireDamage": "true",
+    "reducedDebugInfo": "false",
+    "waterSourceConversion": "true",
+    "projectilesCanBreakBlocks": "true",
+    "announceAdvancements": "true",
+    "drowningDamage": "true",
+    "spawnChunkRadius": "2",
+    "disableRaids": "false",
+    "doWeatherCycle": "true",
+    "mobExplosionDropDecay": "true",
+    "doDaylightCycle": "true",
+    "showDeathMessages": "true",
+    "doTileDrops": "true",
+    "doInsomnia": "true",
+    "keepInventory": "false",
+    "disablePlayerMovementCheck": "false",
+    "doLimitedCrafting": "false",
+    "mobGriefing": "true",
+    "commandModificationBlockLimit": "32768",
+    "doTraderSpawning": "true",
+    "logAdminCommands": "true",
+    "spectatorsGenerateChunks": "true",
+    "doPatrolSpawning": "true",
+    "maxCommandForkCount": "65536"
+  },
+  "unmappedLegacy": [
+    "spawnChunkRadius"
+  ],
+  "unmappedModern": [
+    "minecraft:spawn_monsters",
+    "minecraft:spawner_blocks_work",
+    "minecraft:pvp",
+    "minecraft:allow_entering_nether_using_portals",
+    "minecraft:command_blocks_work"
+  ]
+}

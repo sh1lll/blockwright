@@ -1,0 +1,1149 @@
+{
+  "startedAt": "2026-10-23T09:07:13.364Z",
+  "cases": [
+    {
+      "name": "build 1.21.3 source world",
+      "ok": true,
+      "ms": 12610,
+      "world": "/Users/sh1ll/Library/Application Support/Claude/scratch-workspaces/90f4a20a-dfc0-4775-b465-e93ba60ef5be/b75a739c-8627-43a2-a083-5f5ec37886dd/scratch-2026-10-23-cf7453/verify/worlds/convert/src-1.21.3/world",
+      "chunks": 998
+    },
+    {
+      "name": "downgrade 1.21.3 → 1.20.6",
+      "ok": true,
+      "ms": 19169,
+      "plan": {
+        "chunks": 998,
+        "regions": 8,
+        "regenerated": 0,
+        "blocks": [
+          {
+            "from": "crafter",
+            "to": "dropper",
+            "count": 1
+          },
+          {
+            "from": "tuff_bricks",
+            "to": "stone_bricks",
+            "count": 1
+          },
+          {
+            "from": "copper_bulb",
+            "to": "redstone_lamp",
+            "count": 1
+          }
+        ],
+        "blockProperties": [],
+        "biomes": [],
+        "entities": [
+          {
+            "from": "breeze",
+            "to": "removed",
+            "count": 1
+          }
+        ],
+        "blockEntities": [
+          {
+            "from": "crafter",
+            "to": "dropper",
+            "count": 1
+          }
+        ],
+        "items": [
+          {
+            "from": "mace",
+            "to": "iron_sword",
+            "count": 1
+          },
+          {
+            "from": "wind_charge",
+            "to": "snowball",
+            "count": 1
+          }
+        ],
+        "itemData": [],
+        "components": [],
+        "structures": [],
+        "scheduledTicksRemoved": 37,
+        "layout": [],
+        "errors": []
+      },
+      "conversion": {
+        "method": "downgrade",
+        "report": {
+          "chunks": 998,
+          "regions": 8,
+          "regenerated": 0,
+          "blocks": [
+            {
+              "from": "crafter",
+              "to": "dropper",
+              "count": 1
+            },
+            {
+              "from": "tuff_bricks",
+              "to": "stone_bricks",
+              "count": 1
+            },
+            {
+              "from": "copper_bulb",
+              "to": "redstone_lamp",
+              "count": 1
+            }
+          ],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [
+            {
+              "from": "breeze",
+              "to": "removed",
+              "count": 1
+            }
+          ],
+          "blockEntities": [
+            {
+              "from": "crafter",
+              "to": "dropper",
+              "count": 1
+            }
+          ],
+          "items": [
+            {
+              "from": "mace",
+              "to": "iron_sword",
+              "count": 1
+            },
+            {
+              "from": "wind_charge",
+              "to": "snowball",
+              "count": 1
+            }
+          ],
+          "itemData": [],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 37,
+          "layout": [],
+          "errors": []
+        },
+        "validation": {
+          "server": "1.20.6",
+          "loaded": true,
+          "errors": [],
+          "chunks": 998,
+          "unreadable": 0,
+          "dataVersions": {
+            "3839": 998
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:cherry_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:cherry_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 1 is minecraft:dropper",
+            "cmd": "execute if block 1 150 0 minecraft:dropper",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 2 is minecraft:stone_bricks",
+            "cmd": "execute if block 2 150 0 minecraft:stone_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 3 is minecraft:redstone_lamp[lit=true]",
+            "cmd": "execute if block 3 150 0 minecraft:redstone_lamp[lit=true]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 4 is minecraft:mangrove_planks",
+            "cmd": "execute if block 4 150 0 minecraft:mangrove_planks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 5 is minecraft:oak_stairs[facing=east]",
+            "cmd": "execute if block 5 150 0 minecraft:oak_stairs[facing=east]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 7 is minecraft:glass",
+            "cmd": "execute if block 7 150 0 minecraft:glass",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, Blockwright, stone, 64, iron_sword, snowball",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{count: 1, Slot: 0b, components: {\"minecraft:enchantments\": {levels: {\"minecraft:sharpness\": 5}}, \"minecraft:custom_name\": '\"Blockwright\"'}, id: \"minecraft:diamond_sword\"}, {count: 64, Slot: 1b, id: \"minecraft:stone\"}, {count: 1, Slot: 2b, id: \"minecraft:iron_sword\"}, {count: 3, Slot: 3b, id: \"minecraft:snowball\"}]",
+            "pass": true
+          },
+          {
+            "name": "armor_stand present",
+            "cmd": "execute if entity @e[type=armor_stand,tag=bw]",
+            "reply": "Test passed, count: 1",
+            "pass": true
+          },
+          {
+            "name": "breeze removed",
+            "cmd": "execute if entity @e[type=breeze,tag=bw]",
+            "reply": "Test failed",
+            "pass": true
+          },
+          {
+            "name": "loss report lists the removed breeze",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          },
+          {
+            "name": "cherry grove biome kept",
+            "cmd": "execute if biome 4 150 12 minecraft:cherry_grove",
+            "reply": "Test passed",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "downgrade 1.21.3 → 1.18.2",
+      "ok": true,
+      "ms": 72653,
+      "plan": {
+        "chunks": 998,
+        "regions": 8,
+        "regenerated": 0,
+        "blocks": [
+          {
+            "from": "sculk",
+            "to": "black_wool",
+            "count": 17846
+          },
+          {
+            "from": "sculk_vein",
+            "to": "air",
+            "count": 6359
+          },
+          {
+            "from": "short_grass",
+            "to": "grass",
+            "count": 4049
+          },
+          {
+            "from": "sculk_catalyst",
+            "to": "obsidian",
+            "count": 22
+          },
+          {
+            "from": "sculk_shrieker",
+            "to": "obsidian",
+            "count": 4
+          },
+          {
+            "from": "cherry_log",
+            "to": "birch_log",
+            "count": 1
+          },
+          {
+            "from": "crafter",
+            "to": "dropper",
+            "count": 1
+          },
+          {
+            "from": "tuff_bricks",
+            "to": "stone_bricks",
+            "count": 1
+          },
+          {
+            "from": "copper_bulb",
+            "to": "redstone_lamp",
+            "count": 1
+          },
+          {
+            "from": "mangrove_planks",
+            "to": "jungle_planks",
+            "count": 1
+          }
+        ],
+        "blockProperties": [
+          {
+            "block": "dark_oak_leaves",
+            "dropped": "waterlogged",
+            "count": 15560
+          },
+          {
+            "block": "oak_leaves",
+            "dropped": "waterlogged",
+            "count": 3799
+          },
+          {
+            "block": "birch_leaves",
+            "dropped": "waterlogged",
+            "count": 915
+          },
+          {
+            "block": "spruce_leaves",
+            "dropped": "waterlogged",
+            "count": 269
+          }
+        ],
+        "biomes": [
+          {
+            "from": "deep_dark",
+            "to": "dripstone_caves",
+            "count": 490
+          },
+          {
+            "from": "cherry_grove",
+            "to": "meadow",
+            "count": 2
+          }
+        ],
+        "entities": [
+          {
+            "from": "breeze",
+            "to": "removed",
+            "count": 1
+          }
+        ],
+        "blockEntities": [
+          {
+            "from": "sculk_catalyst",
+            "to": "removed",
+            "count": 12
+          },
+          {
+            "from": "sculk_shrieker",
+            "to": "removed",
+            "count": 2
+          },
+          {
+            "from": "crafter",
+            "to": "dropper",
+            "count": 1
+          }
+        ],
+        "items": [
+          {
+            "from": "mace",
+            "to": "iron_sword",
+            "count": 1
+          },
+          {
+            "from": "wind_charge",
+            "to": "snowball",
+            "count": 1
+          }
+        ],
+        "itemData": [
+          {
+            "field": "enchantments",
+            "outcome": "kept",
+            "count": 1
+          },
+          {
+            "field": "custom_name",
+            "outcome": "kept",
+            "count": 1
+          }
+        ],
+        "components": [],
+        "structures": [
+          {
+            "structure": "ancient_city",
+            "outcome": "removed",
+            "count": 51
+          }
+        ],
+        "scheduledTicksRemoved": 37,
+        "layout": [],
+        "errors": []
+      },
+      "conversion": {
+        "method": "downgrade",
+        "report": {
+          "chunks": 998,
+          "regions": 8,
+          "regenerated": 0,
+          "blocks": [
+            {
+              "from": "sculk",
+              "to": "black_wool",
+              "count": 17846
+            },
+            {
+              "from": "sculk_vein",
+              "to": "air",
+              "count": 6359
+            },
+            {
+              "from": "short_grass",
+              "to": "grass",
+              "count": 4049
+            },
+            {
+              "from": "sculk_catalyst",
+              "to": "obsidian",
+              "count": 22
+            },
+            {
+              "from": "sculk_shrieker",
+              "to": "obsidian",
+              "count": 4
+            },
+            {
+              "from": "cherry_log",
+              "to": "birch_log",
+              "count": 1
+            },
+            {
+              "from": "crafter",
+              "to": "dropper",
+              "count": 1
+            },
+            {
+              "from": "tuff_bricks",
+              "to": "stone_bricks",
+              "count": 1
+            },
+            {
+              "from": "copper_bulb",
+              "to": "redstone_lamp",
+              "count": 1
+            },
+            {
+              "from": "mangrove_planks",
+              "to": "jungle_planks",
+              "count": 1
+            }
+          ],
+          "blockProperties": [
+            {
+              "block": "dark_oak_leaves",
+              "dropped": "waterlogged",
+              "count": 15560
+            },
+            {
+              "block": "oak_leaves",
+              "dropped": "waterlogged",
+              "count": 3799
+            },
+            {
+              "block": "birch_leaves",
+              "dropped": "waterlogged",
+              "count": 915
+            },
+            {
+              "block": "spruce_leaves",
+              "dropped": "waterlogged",
+              "count": 269
+            }
+          ],
+          "biomes": [
+            {
+              "from": "deep_dark",
+              "to": "dripstone_caves",
+              "count": 490
+            },
+            {
+              "from": "cherry_grove",
+              "to": "meadow",
+              "count": 2
+            }
+          ],
+          "entities": [
+            {
+              "from": "breeze",
+              "to": "removed",
+              "count": 1
+            }
+          ],
+          "blockEntities": [
+            {
+              "from": "sculk_catalyst",
+              "to": "removed",
+              "count": 12
+            },
+            {
+              "from": "sculk_shrieker",
+              "to": "removed",
+              "count": 2
+            },
+            {
+              "from": "crafter",
+              "to": "dropper",
+              "count": 1
+            }
+          ],
+          "items": [
+            {
+              "from": "mace",
+              "to": "iron_sword",
+              "count": 1
+            },
+            {
+              "from": "wind_charge",
+              "to": "snowball",
+              "count": 1
+            }
+          ],
+          "itemData": [
+            {
+              "field": "enchantments",
+              "outcome": "kept",
+              "count": 1
+            },
+            {
+              "field": "custom_name",
+              "outcome": "kept",
+              "count": 1
+            }
+          ],
+          "components": [],
+          "structures": [
+            {
+              "structure": "ancient_city",
+              "outcome": "removed",
+              "count": 51
+            }
+          ],
+          "scheduledTicksRemoved": 37,
+          "layout": [],
+          "errors": []
+        },
+        "validation": {
+          "server": "1.18.2",
+          "loaded": true,
+          "errors": [],
+          "chunks": 2025,
+          "unreadable": 0,
+          "dataVersions": {
+            "2975": 2025
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:birch_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:birch_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 1 is minecraft:dropper",
+            "cmd": "execute if block 1 150 0 minecraft:dropper",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 2 is minecraft:stone_bricks",
+            "cmd": "execute if block 2 150 0 minecraft:stone_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 3 is minecraft:redstone_lamp[lit=true]",
+            "cmd": "execute if block 3 150 0 minecraft:redstone_lamp[lit=true]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 4 is minecraft:jungle_planks",
+            "cmd": "execute if block 4 150 0 minecraft:jungle_planks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 5 is minecraft:oak_stairs[facing=east]",
+            "cmd": "execute if block 5 150 0 minecraft:oak_stairs[facing=east]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 7 is minecraft:glass",
+            "cmd": "execute if block 7 150 0 minecraft:glass",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, lvl: 5s, Blockwright, stone, 64b, iron_sword, snowball",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{Slot: 0b, id: \"minecraft:diamond_sword\", Count: 1b, tag: {Damage: 0, Enchantments: [{lvl: 5s, id: \"minecraft:sharpness\"}], display: {Name: '\"Blockwright\"'}}}, {Slot: 1b, id: \"minecraft:stone\", Count: 64b}, {Slot: 2b, id: \"minecraft:iron_sword\", Count: 1b, tag: {Damage: 0}}, {Slot: 3b, id: \"minecraft:snowball\", Count: 3b}]",
+            "pass": true
+          },
+          {
+            "name": "armor_stand present",
+            "cmd": "execute if entity @e[type=armor_stand,tag=bw]",
+            "reply": "Test passed, count: 1",
+            "pass": true
+          },
+          {
+            "name": "armor stand keeps helmet",
+            "cmd": "data get entity @e[type=armor_stand,tag=bw,limit=1] ArmorItems",
+            "reply": "Armor Stand has the following entity data: [{}, {}, {}, {id: \"minecraft:diamond_helmet\", Count: 1b, tag: {Damage: 0}}]",
+            "pass": true
+          },
+          {
+            "name": "world seed preserved",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          },
+          {
+            "name": "cherry grove became meadow in the saved chunk",
+            "cmd": "save-all flush",
+            "reply": "Saving the game (this may take a moment!)Saved the game",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "build 1.16.5 source world",
+      "ok": true,
+      "ms": 18266,
+      "world": "/Users/sh1ll/Library/Application Support/Claude/scratch-workspaces/90f4a20a-dfc0-4775-b465-e93ba60ef5be/b75a739c-8627-43a2-a083-5f5ec37886dd/scratch-2026-10-23-cf7453/verify/worlds/convert/src-1.16.5/world"
+    },
+    {
+      "name": "upgrade 1.16.5 → 1.21.3 with regeneration",
+      "ok": true,
+      "ms": 46328,
+      "chunksBefore": 529,
+      "conversion": {
+        "method": "upgrade",
+        "report": {
+          "chunks": 529,
+          "regions": 4,
+          "regenerated": 503,
+          "blocks": [],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [],
+          "blockEntities": [],
+          "items": [],
+          "itemData": [],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 0,
+          "layout": [],
+          "errors": [],
+          "upgradeErrors": []
+        },
+        "validation": {
+          "server": "1.21.3",
+          "loaded": true,
+          "errors": [],
+          "chunks": 1000,
+          "unreadable": 0,
+          "dataVersions": {
+            "4082": 1000
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:dirt_path",
+            "cmd": "execute if block 0 150 0 minecraft:dirt_path",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, Old blade, cobblestone, 32",
+            "cmd": "data get block 1 150 0 Items",
+            "reply": "1, 150, 0 has the following block data: [{count: 1, Slot: 0b, components: {\"minecraft:enchantments\": {levels: {\"minecraft:sharpness\": 5}}, \"minecraft:custom_name\": '\"Old blade\"'}, id: \"minecraft:diamond_sword\"}, {count: 32, Slot: 1b, id: \"minecraft:cobblestone\"}]",
+            "pass": true
+          },
+          {
+            "name": "block at 2 is minecraft:oak_stairs[facing=east]",
+            "cmd": "execute if block 2 150 0 minecraft:oak_stairs[facing=east]",
+            "reply": "Test passed",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "round trip 1.20.6 → 1.21.3 with history",
+      "ok": true,
+      "ms": 24320,
+      "conversion": {
+        "method": "upgrade",
+        "report": {
+          "chunks": 0,
+          "regions": 0,
+          "regenerated": 0,
+          "blocks": [],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [],
+          "blockEntities": [],
+          "items": [],
+          "itemData": [],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 0,
+          "layout": [],
+          "errors": [],
+          "upgradeErrors": []
+        },
+        "validation": {
+          "server": "1.21.3",
+          "loaded": true,
+          "errors": [],
+          "chunks": 998,
+          "unreadable": 0,
+          "dataVersions": {
+            "4082": 998
+          },
+          "ok": true
+        },
+        "checkpoint": 2
+      },
+      "history": [
+        "1.21.3 → 1.20.6 (downgrade)",
+        "1.20.6 → 1.21.3 (upgrade)"
+      ],
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:cherry_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:cherry_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, Blockwright",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{count: 1, Slot: 0b, components: {\"minecraft:enchantments\": {levels: {\"minecraft:sharpness\": 5}}, \"minecraft:custom_name\": '\"Blockwright\"'}, id: \"minecraft:diamond_sword\"}, {count: 64, Slot: 1b, id: \"minecraft:stone\"}, {count: 1, Slot: 2b, id: \"minecraft:iron_sword\"}, {count: 3, Slot: 3b, id: \"minecraft:snowball\"}]",
+            "pass": true
+          },
+          {
+            "name": "history has both checkpoints",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "build 26.3 source world",
+      "ok": true,
+      "ms": 8826,
+      "world": "/Users/sh1ll/Library/Application Support/Claude/scratch-workspaces/90f4a20a-dfc0-4775-b465-e93ba60ef5be/b75a739c-8627-43a2-a083-5f5ec37886dd/scratch-2026-10-23-cf7453/verify/worlds/convert/src-26.3/world"
+    },
+    {
+      "name": "downgrade 26.3 → 1.21.11 (folder layout restored)",
+      "ok": true,
+      "ms": 15019,
+      "conversion": {
+        "method": "downgrade",
+        "report": {
+          "chunks": 821,
+          "regions": 5,
+          "regenerated": 0,
+          "blocks": [],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [],
+          "blockEntities": [],
+          "items": [],
+          "itemData": [],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 27,
+          "layout": [
+            "level.dat: game rules, weather, day time, world-gen settings, boss bars, scheduled events, trader timers, dragon fight and difficulty restored",
+            "world.partial/data/minecraft/random_sequences.dat → world.partial/data/random_sequences.dat",
+            "world.partial/data/minecraft/scoreboard.dat → world.partial/data/scoreboard.dat",
+            "world.partial/data/minecraft/stopwatches.dat → world.partial/data/stopwatches.dat",
+            "dimensions/minecraft/overworld/region → to-1.21.11/world.partial/region",
+            "dimensions/minecraft/overworld/entities → to-1.21.11/world.partial/entities",
+            "overworld/data/minecraft/chunk_tickets.dat → world.partial/data/chunks.dat",
+            "overworld/data/minecraft/raids.dat → world.partial/data/raids.dat",
+            "overworld/data/minecraft/world_border.dat → world.partial/data/world_border.dat",
+            "the_nether/data/minecraft/chunk_tickets.dat → DIM-1/data/chunks.dat",
+            "the_nether/data/minecraft/raids.dat → DIM-1/data/raids.dat",
+            "the_nether/data/minecraft/world_border.dat → DIM-1/data/world_border.dat",
+            "the_end/data/minecraft/chunk_tickets.dat → DIM1/data/chunks.dat",
+            "the_end/data/minecraft/raids.dat → DIM1/data/raids_end.dat",
+            "the_end/data/minecraft/world_border.dat → DIM1/data/world_border.dat",
+            "to-1.21.11/world.partial/players/data → to-1.21.11/world.partial/playerdata"
+          ],
+          "errors": []
+        },
+        "validation": {
+          "server": "1.21.11",
+          "loaded": true,
+          "errors": [],
+          "chunks": 821,
+          "unreadable": 0,
+          "dataVersions": {
+            "4671": 821
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:cherry_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:cherry_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 1 is minecraft:crafter",
+            "cmd": "execute if block 1 150 0 minecraft:crafter",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 2 is minecraft:tuff_bricks",
+            "cmd": "execute if block 2 150 0 minecraft:tuff_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 5 is minecraft:oak_stairs[facing=east]",
+            "cmd": "execute if block 5 150 0 minecraft:oak_stairs[facing=east]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, Blockwright, mace, wind_charge",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{components: {\"minecraft:enchantments\": {\"minecraft:sharpness\": 5}, \"minecraft:custom_name\": \"Blockwright\"}, count: 1, Slot: 0b, id: \"minecraft:diamond_sword\"}, {count: 64, Slot: 1b, id: \"minecraft:stone\"}, {count: 1, Slot: 2b, id: \"minecraft:mace\"}, {count: 3, Slot: 3b, id: \"minecraft:wind_charge\"}]",
+            "pass": true
+          },
+          {
+            "name": "armor_stand present",
+            "cmd": "execute if entity @e[type=armor_stand,tag=bw]",
+            "reply": "Test passed. Count: 1",
+            "pass": true
+          },
+          {
+            "name": "breeze present",
+            "cmd": "execute if entity @e[type=breeze,tag=bw]",
+            "reply": "Test passed. Count: 1",
+            "pass": true
+          },
+          {
+            "name": "armor stand keeps helmet",
+            "cmd": "data get entity @e[type=armor_stand,tag=bw,limit=1] equipment",
+            "reply": "Stand has the following entity data: {head: {count: 1, id: \"minecraft:diamond_helmet\"}}",
+            "pass": true
+          },
+          {
+            "name": "keep inventory still on",
+            "cmd": "gamerule keep_inventory",
+            "reply": "Gamerule keep_inventory is currently set to: true",
+            "pass": true
+          },
+          {
+            "name": "daylight cycle still off",
+            "cmd": "gamerule advance_time",
+            "reply": "Gamerule advance_time is currently set to: false",
+            "pass": true
+          },
+          {
+            "name": "random tick speed still 7",
+            "cmd": "gamerule random_tick_speed",
+            "reply": "Gamerule random_tick_speed is currently set to: 7",
+            "pass": true
+          },
+          {
+            "name": "time of day kept",
+            "cmd": "time query daytime",
+            "reply": "The time is 6000",
+            "pass": true
+          },
+          {
+            "name": "boss bar kept",
+            "cmd": "bossbar list",
+            "reply": "There are 1 custom bossbar(s) active: [Hello]",
+            "pass": true
+          },
+          {
+            "name": "world border kept",
+            "cmd": "worldborder get",
+            "reply": "The world border is currently 5000 block(s) wide",
+            "pass": true
+          },
+          {
+            "name": "world seed kept",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "downgrade 26.3 → 1.21.3 (layout + game rule names restored)",
+      "ok": true,
+      "ms": 16568,
+      "conversion": {
+        "method": "downgrade",
+        "report": {
+          "chunks": 821,
+          "regions": 5,
+          "regenerated": 0,
+          "blocks": [
+            {
+              "from": "leaf_litter",
+              "to": "air",
+              "count": 904
+            },
+            {
+              "from": "iron_chain",
+              "to": "chain",
+              "count": 33
+            }
+          ],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [],
+          "blockEntities": [],
+          "items": [],
+          "itemData": [
+            {
+              "field": "equipment",
+              "outcome": "ArmorItems/HandItems",
+              "count": 1
+            }
+          ],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 27,
+          "layout": [
+            "level.dat: game rules, weather, day time, world-gen settings, boss bars, scheduled events, trader timers, dragon fight and difficulty restored",
+            "world.partial/data/minecraft/random_sequences.dat → world.partial/data/random_sequences.dat",
+            "world.partial/data/minecraft/scoreboard.dat → world.partial/data/scoreboard.dat",
+            "world.partial/data/minecraft/stopwatches.dat → world.partial/data/stopwatches.dat",
+            "dimensions/minecraft/overworld/region → from-26.3-to-1.21.3/world.partial/region",
+            "dimensions/minecraft/overworld/entities → from-26.3-to-1.21.3/world.partial/entities",
+            "overworld/data/minecraft/chunk_tickets.dat → world.partial/data/chunks.dat",
+            "overworld/data/minecraft/raids.dat → world.partial/data/raids.dat",
+            "overworld/data/minecraft/world_border.dat → world.partial/data/world_border.dat",
+            "the_nether/data/minecraft/chunk_tickets.dat → DIM-1/data/chunks.dat",
+            "the_nether/data/minecraft/raids.dat → DIM-1/data/raids.dat",
+            "the_nether/data/minecraft/world_border.dat → DIM-1/data/world_border.dat",
+            "the_end/data/minecraft/chunk_tickets.dat → DIM1/data/chunks.dat",
+            "the_end/data/minecraft/raids.dat → DIM1/data/raids_end.dat",
+            "the_end/data/minecraft/world_border.dat → DIM1/data/world_border.dat",
+            "from-26.3-to-1.21.3/world.partial/players/data → from-26.3-to-1.21.3/world.partial/playerdata",
+            "game rules: 53 converted to the old names, 5 without an older equivalent left at defaults",
+            "spawn point moved back to SpawnX/Y/Z",
+            "world border moved back into level.dat"
+          ],
+          "errors": []
+        },
+        "validation": {
+          "server": "1.21.3",
+          "loaded": true,
+          "errors": [],
+          "chunks": 910,
+          "unreadable": 0,
+          "dataVersions": {
+            "4082": 910
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:cherry_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:cherry_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 1 is minecraft:crafter",
+            "cmd": "execute if block 1 150 0 minecraft:crafter",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 2 is minecraft:tuff_bricks",
+            "cmd": "execute if block 2 150 0 minecraft:tuff_bricks",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, levels, sharpness, mace",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{count: 1, Slot: 0b, components: {\"minecraft:enchantments\": {levels: {\"minecraft:sharpness\": 5}}, \"minecraft:custom_name\": '\"Blockwright\"'}, id: \"minecraft:diamond_sword\"}, {count: 64, Slot: 1b, id: \"minecraft:stone\"}, {count: 1, Slot: 2b, id: \"minecraft:mace\"}, {count: 3, Slot: 3b, id: \"minecraft:wind_charge\"}]",
+            "pass": true
+          },
+          {
+            "name": "item name converted back to JSON text",
+            "cmd": "data get block 6 150 0 Items[0].components",
+            "reply": "6, 150, 0 has the following block data: {\"minecraft:enchantments\": {levels: {\"minecraft:sharpness\": 5}}, \"minecraft:custom_name\": '\"Blockwright\"'}",
+            "pass": true
+          },
+          {
+            "name": "armor_stand present",
+            "cmd": "execute if entity @e[type=armor_stand,tag=bw]",
+            "reply": "Test passed, count: 1",
+            "pass": true
+          },
+          {
+            "name": "armor stand helmet back in ArmorItems",
+            "cmd": "data get entity @e[type=armor_stand,tag=bw,limit=1] ArmorItems",
+            "reply": "Stand has the following entity data: [{}, {}, {}, {count: 1, id: \"minecraft:diamond_helmet\"}]",
+            "pass": true
+          },
+          {
+            "name": "armor stand name converted",
+            "cmd": "data get entity @e[type=armor_stand,tag=bw,limit=1] CustomName",
+            "reply": "Stand has the following entity data: '\"Stand\"'",
+            "pass": true
+          },
+          {
+            "name": "keep inventory still on",
+            "cmd": "gamerule keepInventory",
+            "reply": "Gamerule keepInventory is currently set to: true",
+            "pass": true
+          },
+          {
+            "name": "daylight cycle still off",
+            "cmd": "gamerule doDaylightCycle",
+            "reply": "Gamerule doDaylightCycle is currently set to: false",
+            "pass": true
+          },
+          {
+            "name": "random tick speed still 7",
+            "cmd": "gamerule randomTickSpeed",
+            "reply": "Gamerule randomTickSpeed is currently set to: 7",
+            "pass": true
+          },
+          {
+            "name": "time of day kept",
+            "cmd": "time query daytime",
+            "reply": "The time is 6000",
+            "pass": true
+          },
+          {
+            "name": "boss bar kept",
+            "cmd": "bossbar list",
+            "reply": "There are 1 custom bossbar(s) active: [Hello]",
+            "pass": true
+          },
+          {
+            "name": "world border kept",
+            "cmd": "worldborder get",
+            "reply": "The world border is currently 5000 block(s) wide",
+            "pass": true
+          },
+          {
+            "name": "world seed kept",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    },
+    {
+      "name": "upgrade 1.21.3 → 26.3 (official upgrader)",
+      "ok": true,
+      "ms": 24654,
+      "conversion": {
+        "method": "upgrade",
+        "report": {
+          "chunks": 0,
+          "regions": 0,
+          "regenerated": 0,
+          "blocks": [],
+          "blockProperties": [],
+          "biomes": [],
+          "entities": [],
+          "blockEntities": [],
+          "items": [],
+          "itemData": [],
+          "components": [],
+          "structures": [],
+          "scheduledTicksRemoved": 0,
+          "layout": [],
+          "errors": [],
+          "upgradeErrors": []
+        },
+        "validation": {
+          "server": "26.3",
+          "loaded": true,
+          "errors": [],
+          "chunks": 998,
+          "unreadable": 0,
+          "dataVersions": {
+            "5023": 998
+          },
+          "ok": true
+        },
+        "checkpoint": 1
+      },
+      "checks": {
+        "checks": [
+          {
+            "name": "block at 0 is minecraft:cherry_log[axis=x]",
+            "cmd": "execute if block 0 150 0 minecraft:cherry_log[axis=x]",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "block at 1 is minecraft:crafter",
+            "cmd": "execute if block 1 150 0 minecraft:crafter",
+            "reply": "Test passed",
+            "pass": true
+          },
+          {
+            "name": "chest keeps diamond_sword, sharpness, Blockwright, mace",
+            "cmd": "data get block 6 150 0 Items",
+            "reply": "6, 150, 0 has the following block data: [{components: {\"minecraft:enchantments\": {\"minecraft:sharpness\": 5}, \"minecraft:custom_name\": \"Blockwright\"}, count: 1, Slot: 0b, id: \"minecraft:diamond_sword\"}, {count: 64, Slot: 1b, id: \"minecraft:stone\"}, {count: 1, Slot: 2b, id: \"minecraft:mace\"}, {count: 3, Slot: 3b, id: \"minecraft:wind_charge\"}]",
+            "pass": true
+          },
+          {
+            "name": "armor_stand present",
+            "cmd": "execute if entity @e[type=armor_stand,tag=bw]",
+            "reply": "Test passed. Count: 1",
+            "pass": true
+          },
+          {
+            "name": "world seed kept",
+            "cmd": "seed",
+            "reply": "Seed: [12345]",
+            "pass": true
+          }
+        ],
+        "serverErrors": []
+      }
+    }
+  ],
+  "finishedAt": "2026-10-23T09:11:31.963Z"
+}

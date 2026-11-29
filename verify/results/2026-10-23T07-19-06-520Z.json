@@ -1,0 +1,493 @@
+{
+  "startedAt": "2026-10-23T07:19:06.520Z",
+  "versions": [
+    "1.21.3"
+  ],
+  "seeds": [
+    "12345"
+  ],
+  "quick": true,
+  "worlds": [
+    {
+      "version": "1.21.3",
+      "seedInput": "12345",
+      "seed": "12345",
+      "startMs": 8622,
+      "seedCheck": {
+        "game": "12345",
+        "engine": "12345",
+        "result": "match"
+      },
+      "structures": [
+        {
+          "type": "village",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 160,
+            "y": null,
+            "z": 880,
+            "dist": 894
+          },
+          "engine": {
+            "x": -144,
+            "z": -832,
+            "d": 844
+          },
+          "result": "match_search_order"
+        },
+        {
+          "type": "stronghold",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -544,
+            "y": null,
+            "z": -1648,
+            "dist": 1735
+          },
+          "engine": {
+            "x": -556,
+            "z": -1644,
+            "d": 1735
+          },
+          "result": "match"
+        },
+        {
+          "type": "mansion",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 4656,
+            "y": null,
+            "z": 7056,
+            "dist": 8453
+          },
+          "engine": {
+            "x": 4656,
+            "z": 7056,
+            "d": 8454
+          },
+          "result": "match"
+        },
+        {
+          "type": "monument",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 1760,
+            "y": null,
+            "z": -1360,
+            "dist": 2224
+          },
+          "engine": {
+            "x": 608,
+            "z": -1840,
+            "d": 1938
+          },
+          "result": "match_search_order"
+        },
+        {
+          "type": "desert_pyramid",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -5120,
+            "y": null,
+            "z": -4864,
+            "dist": 7062
+          },
+          "engine": {
+            "x": -3008,
+            "z": 1216,
+            "d": 3244
+          },
+          "result": "engine_false_positive"
+        },
+        {
+          "type": "jungle_pyramid",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -1520,
+            "y": null,
+            "z": 32,
+            "dist": 1520
+          },
+          "engine": {
+            "x": -1520,
+            "z": 32,
+            "d": 1520
+          },
+          "result": "match"
+        },
+        {
+          "type": "swamp_hut",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -2016,
+            "y": null,
+            "z": -1696,
+            "dist": 2634
+          },
+          "engine": {
+            "x": -2016,
+            "z": -1696,
+            "d": 2635
+          },
+          "result": "match"
+        },
+        {
+          "type": "igloo",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 576,
+            "y": null,
+            "z": 656,
+            "dist": 872
+          },
+          "engine": {
+            "x": 576,
+            "z": 656,
+            "d": 873
+          },
+          "result": "match"
+        },
+        {
+          "type": "pillager_outpost",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 272,
+            "y": null,
+            "z": -960,
+            "dist": 997
+          },
+          "engine": {
+            "x": 272,
+            "z": -960,
+            "d": 998
+          },
+          "result": "match"
+        },
+        {
+          "type": "shipwreck",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 176,
+            "y": null,
+            "z": 160,
+            "dist": 237
+          },
+          "engine": {
+            "x": -128,
+            "z": 32,
+            "d": 132
+          },
+          "result": "match_search_order"
+        },
+        {
+          "type": "ocean_ruin",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 112,
+            "y": null,
+            "z": 80,
+            "dist": 137
+          },
+          "engine": {
+            "x": 112,
+            "z": 80,
+            "d": 138
+          },
+          "result": "match"
+        },
+        {
+          "type": "buried_treasure",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 761,
+            "y": null,
+            "z": 409,
+            "dist": 863
+          },
+          "engine": {
+            "x": 761,
+            "z": 409,
+            "d": 864
+          },
+          "result": "match"
+        },
+        {
+          "type": "ruined_portal",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 16,
+            "y": null,
+            "z": 0,
+            "dist": 16
+          },
+          "engine": {
+            "x": 16,
+            "z": 0,
+            "d": 16
+          },
+          "result": "match"
+        },
+        {
+          "type": "ancient_city",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -288,
+            "y": null,
+            "z": -288,
+            "dist": 407
+          },
+          "engine": {
+            "x": 176,
+            "z": -176,
+            "d": 249
+          },
+          "result": "match_search_order"
+        },
+        {
+          "type": "trail_ruins",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 144,
+            "y": null,
+            "z": 1392,
+            "dist": 1399
+          },
+          "engine": {
+            "x": 608,
+            "z": 32,
+            "d": 609
+          },
+          "result": "engine_false_positive"
+        },
+        {
+          "type": "trial_chambers",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 0,
+            "y": null,
+            "z": 224,
+            "dist": 224
+          },
+          "engine": {
+            "x": 0,
+            "z": 224,
+            "d": 224
+          },
+          "result": "match"
+        },
+        {
+          "type": "fortress",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 112,
+            "y": null,
+            "z": 672,
+            "dist": 681
+          },
+          "engine": {
+            "x": 96,
+            "z": -512,
+            "d": 521
+          },
+          "result": "match_search_order"
+        },
+        {
+          "type": "bastion_remnant",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 192,
+            "y": null,
+            "z": 320,
+            "dist": 373
+          },
+          "engine": {
+            "x": -272,
+            "z": -128,
+            "d": 301
+          },
+          "result": "match_search_order"
+        }
+      ],
+      "biomes": [
+        {
+          "biome": "plains",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -288,
+            "y": 64,
+            "z": 320,
+            "dist": 430
+          },
+          "engine": "plains",
+          "result": "match"
+        },
+        {
+          "biome": "forest",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -256,
+            "y": 64,
+            "z": 256,
+            "dist": 362
+          },
+          "engine": "forest",
+          "result": "match"
+        },
+        {
+          "biome": "desert",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -2208,
+            "y": 64,
+            "z": 640,
+            "dist": 2298
+          },
+          "engine": "desert",
+          "result": "match"
+        },
+        {
+          "biome": "taiga",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 352,
+            "y": 64,
+            "z": 512,
+            "dist": 621
+          },
+          "engine": "taiga",
+          "result": "match"
+        },
+        {
+          "biome": "snowy_plains",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": 672,
+            "y": 64,
+            "z": -640,
+            "dist": 928
+          },
+          "engine": "snowy_plains",
+          "result": "match"
+        },
+        {
+          "biome": "jungle",
+          "from": [
+            0,
+            0
+          ],
+          "game": {
+            "x": -576,
+            "y": 64,
+            "z": -416,
+            "dist": 710
+          },
+          "engine": "jungle",
+          "result": "match"
+        }
+      ],
+      "spawn": {
+        "game": {
+          "x": 96,
+          "z": -32
+        },
+        "engine": {
+          "x": 104,
+          "z": -24
+        },
+        "distance": 11
+      },
+      "inspector": {
+        "edition": "java",
+        "version": "1.21.3",
+        "dataVersion": 4082,
+        "seed": "12345",
+        "result": "match"
+      },
+      "serverErrors": [],
+      "summary": {
+        "structures": {
+          "match_search_order": 6,
+          "match": 10,
+          "engine_false_positive": 2
+        },
+        "biomes": {
+          "match": 6
+        },
+        "seed": "match",
+        "inspector": "match",
+        "spawnDistance": 11
+      }
+    }
+  ],
+  "datapack": null,
+  "finishedAt": "2026-10-23T07:19:27.521Z"
+}

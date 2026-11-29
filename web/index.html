@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockwright</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="nav">
+    <div class="brand"><span class="logo"></span><div><b>Blockwright</b><small>world tools for Minecraft</small></div></div>
+    <nav>
+      <button data-tab="world" class="active">World Studio</button>
+      <button data-tab="version">Version &amp; Conversion</button>
+      <button data-tab="creator">World Creator</button>
+      <button data-tab="content">Content Studio</button>
+      <button data-tab="modpack">Modpack Studio</button>
+      <button data-tab="compat">Compatibility</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+    <div class="status" id="status">Checking engine…</div>
+    <p class="fine">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </aside>
+
+  <main>
+    <!-- WORLD STUDIO -->
+    <section id="tab-world" class="tab active">
+      <header>
+        <h1>Describe your world</h1>
+        <p>Blockwright turns your description into requirements, then searches real seeds and explains how each result matches.</p>
+      </header>
+      <div class="world-grid">
+        <div class="col">
+          <div class="card">
+            <textarea id="prompt" rows="4" placeholder="A large valley surrounded by snowy mountains, a river through the middle, a village near spawn, a woodland mansion within 1,000 blocks, and a stronghold reasonably close to my base."></textarea>
+            <div class="row">
+              <select id="edition" title="Edition"><option value="java">Java</option><option value="bedrock">Bedrock</option></select>
+              <select id="version" title="Game version"></select>
+              <label class="check"><input type="checkbox" id="large"> Large biomes</label>
+              <span class="spacer"></span>
+              <button id="interpret" class="primary">Interpret</button>
+            </div>
+            <p class="hint" id="prompt-hint">Tip: after the first pass, type changes like “remove the mansion” or “make the village within 150 blocks”.</p>
+          </div>
+
+          <div class="card" id="design-card" hidden>
+            <div class="card-head"><h2>Requirements</h2><span id="design-source" class="tag"></span></div>
+            <ul id="reqs" class="reqs"></ul>
+            <ul id="notes" class="notes"></ul>
+            <div class="row">
+              <label class="inline">Search time
+                <select id="budget"><option value="8000">8 s</option><option value="15000" selected>15 s</option><option value="30000">30 s</option><option value="60000">60 s</option></select>
+              </label>
+              <span class="spacer"></span>
+              <button id="search" class="primary">Search seeds</button>
+            </div>
+          </div>
+
+          <div class="card" id="results-card" hidden>
+            <div class="card-head"><h2>Candidate worlds</h2><span id="search-stats" class="muted"></span></div>
+            <ol id="results" class="results"></ol>
+          </div>
+        </div>
+
+        <div class="col map-col">
+          <div class="card map-card">
+            <div class="card-head">
+              <h2 id="map-title">Map</h2>
+              <div class="row tight">
+                <input id="map-seed" placeholder="Seed" size="14">
+                <select id="map-scale"><option value="4">1:4</option><option value="16">1:16</option></select>
+                <button id="map-go">Show</button>
+              </div>
+            </div>
+            <div class="map-wrap">
+              <canvas id="map" width="512" height="512"></canvas>
+              <div id="map-tip" class="map-tip" hidden></div>
+              <div id="map-empty" class="map-empty">Pick a candidate or enter a seed to see its biome map.</div>
+            </div>
+            <div id="map-legend" class="legend"></div>
+            <p class="hint">Drag to pan. Coordinates are block X / Z. Biomes are exact; structure markers are positions that pass the engine's checks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERSION STUDIO -->
+    <section id="tab-version" class="tab">
+      <header>
+        <h1>Version &amp; Conversion</h1>
+        <p>See how a seed changes between versions, find a seed that recreates an old world in a newer version, and inspect existing worlds.</p>
+      </header>
+      <div class="grid-2">
+        <div class="card">
+          <h2>Compare a seed across versions</h2>
+          <div class="row"><input id="cmp-seed" placeholder="Seed, e.g. 12345"><button id="cmp-go" class="primary">Compare</button></div>
+          <div id="cmp-versions" class="chips"></div>
+          <div id="cmp-out"></div>
+        </div>
+        <div class="card">
+          <h2>Adapt a seed to another version</h2>
+          <p class="muted">Profiles the original world (spawn biome, landscape, nearby structures) and searches the target version for the closest match. This finds a different seed, not a converted one.</p>
+          <div class="row"><input id="ad-seed" placeholder="Seed"><select id="ad-from"></select><span>→</span><select id="ad-to"></select><button id="ad-go" class="primary">Adapt</button></div>
+          <div id="ad-out"></div>
+        </div>
+        <div class="card span-2">
+          <h2>Convert a world</h2>
+          <p class="muted">Upgrades use Mojang's own upgrader (the official server for the target version). Downgrades rewrite the world within the 1.18+ format, replacing what the older version lacks. The original folder is never changed; the result goes to a new folder with a loss report and a checkpoint.</p>
+          <div class="row"><input id="cv-path" class="grow" placeholder="/path/to/.minecraft/saves/My World"><span>→</span><select id="cv-target"></select></div>
+          <div class="row">
+            <label class="check"><input type="checkbox" id="cv-regen"> Regenerate unvisited chunks with the new terrain (upgrades)</label>
+            <span class="spacer"></span>
+            <button id="cv-plan">Preview changes</button>
+          </div>
+          <div id="cv-out"></div>
+        </div>
+        <div class="card span-2">
+          <h2>Inspect a world</h2>
+          <p class="muted">Reads <code>level.dat</code> and the folder layout of a Java or Bedrock world on this computer. Nothing is modified.</p>
+          <div class="row"><input id="ins-path" class="grow" placeholder="/path/to/.minecraft/saves/My World"><button id="ins-go" class="primary">Inspect</button></div>
+          <div id="ins-out"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORLD CREATOR -->
+    <section id="tab-creator" class="tab">
+      <header>
+        <h1>World Creator</h1>
+        <p>When no natural seed can match a design, change the rules. This first tool exports a datapack that makes chosen structures generate more often.</p>
+      </header>
+      <div class="grid-2">
+        <div class="card">
+          <h2>Structure frequency datapack</h2>
+          <div class="row"><label class="inline">Version <select id="dp-version"></select></label></div>
+          <ul id="dp-list" class="sliders"></ul>
+          <div class="row"><span class="spacer"></span><button id="dp-go" class="primary">Download datapack</button></div>
+          <ul id="dp-notes" class="notes"></ul>
+        </div>
+        <div class="card">
+          <h2>Coming next in World Creator</h2>
+          <ul class="roadmap">
+            <li><b>Paint a layout</b> — draw biomes and landmarks on the map canvas and export a custom-terrain datapack.</li>
+            <li><b>Place exact structures</b> — put a village or schematic at chosen coordinates in a generated world.</li>
+            <li><b>Regenerate chunks</b> — regenerate unexplored regions of an existing world with newer rules.</li>
+            <li><b>Bedrock export</b> — behavior packs using Bedrock's worldgen features.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT STUDIO -->
+    <section id="tab-content" class="tab">
+      <header>
+        <h1>Content Studio</h1>
+        <p>Describe recipes, mob drops, functions, advancements or tags. The model drafts a datapack for the version you pick; every id is checked against that version's real registries before you can download it.</p>
+      </header>
+      <div class="card">
+        <textarea id="ct-prompt" rows="3" placeholder="Nine rotten flesh craft into leather. Zombies drop a diamond sword called Excalibur with sharpness 5 about 5% of the time. A function that gives night vision at sunset."></textarea>
+        <div class="row"><label class="inline">Version <select id="ct-version"></select></label><span class="spacer"></span><button id="ct-draft" class="primary">Draft datapack</button></div>
+        <p class="hint">Works best with a model selected in Settings; without one, a small set of phrasings is understood by built-in rules.</p>
+      </div>
+      <div class="card" id="ct-card" hidden>
+        <div class="card-head"><h2>Draft</h2><span id="ct-source" class="tag"></span></div>
+        <ul id="ct-items" class="reqs"></ul>
+        <ul id="ct-notes" class="notes"></ul>
+        <details><summary>Edit the draft (JSON)</summary><textarea id="ct-json" rows="14" spellcheck="false"></textarea>
+          <div class="row"><button id="ct-check">Check edits</button></div></details>
+        <div class="row"><span class="spacer"></span><button id="ct-export" class="primary">Download datapack</button></div>
+      </div>
+    </section>
+
+    <!-- MODPACK STUDIO -->
+    <section id="tab-modpack" class="tab">
+      <header>
+        <h1>Modpack Studio</h1>
+        <p>Scan an instance folder for mods, datapacks and resource packs. Finds missing dependencies, conflicts, duplicates and version mismatches, and writes a reproducible profile.</p>
+      </header>
+      <div class="card">
+        <div class="row">
+          <input id="mp-path" class="grow" placeholder="/path/to/instance (folder containing mods/, or a folder of jars)">
+          <input id="mp-mc" placeholder="MC version (auto)" size="14">
+          <select id="mp-loader"><option value="">Loader (auto)</option><option>fabric</option><option>quilt</option><option>forge</option><option>neoforge</option></select>
+          <button id="mp-go" class="primary">Scan</button>
+        </div>
+        <div id="mp-out"></div>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="tab-settings" class="tab">
+      <header>
+        <h1>Settings</h1>
+        <p>Choose the model that interprets your world descriptions. Any OpenAI-compatible endpoint works — local models (Ollama, LM Studio, llama.cpp, vLLM) or hosted ones — as well as Claude. With no model, the built-in parser is used, and it remains the fallback whenever a model is unavailable.</p>
+      </header>
+      <div class="card">
+        <h2>Request interpretation model</h2>
+        <div class="settings-grid">
+          <label>Provider</label><select id="llm-preset"></select>
+          <label>Endpoint URL</label><input id="llm-url" placeholder="http://localhost:11434/v1">
+          <label>Model</label>
+          <div class="row tight"><input id="llm-model" class="grow" list="llm-models" placeholder="e.g. qwen3:4b, gpt-5, llama-3.3-70b"><datalist id="llm-models"></datalist><button id="llm-list">Find models</button></div>
+          <label>API key</label>
+          <div class="row tight"><input id="llm-key" class="grow" type="password" autocomplete="off" placeholder="Not needed for local models"><button id="llm-clear">Clear saved key</button></div>
+        </div>
+        <p class="hint">Keys are stored only on this computer in ~/.blockwright/config.json (readable by your user only) and are never sent back to the browser.</p>
+        <div class="row"><span class="spacer"></span><button id="llm-test">Save &amp; test</button><button id="llm-save" class="primary">Save</button></div>
+        <div id="llm-out"></div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY -->
+    <section id="tab-compat" class="tab">
+      <header>
+        <h1>Compatibility</h1>
+        <p>What each feature supports, per edition, version and platform. Labels: <span class="badge verified">verified</span> <span class="badge approximate">approximate</span> <span class="badge partial">partial</span> <span class="badge planned">planned</span> <span class="badge unsupported">unsupported</span></p>
+      </header>
+      <div class="card" id="evidence"><h2>Checked against the real game</h2><p class="muted">Loading verification results…</p></div>
+      <div id="compat-out"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

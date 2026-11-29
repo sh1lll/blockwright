@@ -37,12 +37,16 @@ Converting worlds between Java and Bedrock needs [Java 21 or newer](https://adop
 
 Blockwright keeps its files in a `.blockwright` folder in your home folder. Delete that folder to remove it completely.
 
+## Building from source
+
+The full source is in this repository. See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for how it's laid out, how to build it, and how results are verified.
+
 ## Feedback
 
 Please report bugs and send feature requests in [Issues](https://github.com/sh1lll/blockwright/issues).
 
 ## Licence
 
-Blockwright is free to use, and all rights are reserved. See [LICENSE](LICENSE). Open-source components are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+Blockwright is open source under the [MIT licence](LICENSE). Open-source components are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
 *Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*

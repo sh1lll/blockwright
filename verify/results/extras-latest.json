@@ -1,0 +1,645 @@
+{
+  "seed": "12345",
+  "versions": [
+    {
+      "version": "26.3",
+      "height": {
+        "columns": 12544,
+        "exact": 10387,
+        "within1": 11886,
+        "median": 0,
+        "note": "Real height is the saved OCEAN_FLOOR heightmap (includes trees and structures), predicted is raw terrain."
+      },
+      "ores": {
+        "realDiamondBlocks": 1132,
+        "predictedPositions": 1450,
+        "realBlocksPredicted": 989,
+        "recall": 0.874
+      },
+      "loot": {
+        "predicted": 17,
+        "found": 10,
+        "structureNotGenerated": 4,
+        "itemMatches": 10,
+        "chests": 10,
+        "seedMatches": 10,
+        "details": [
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1452,
+            "z": -670,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1446,
+            "z": -668,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1447,
+            "z": -668,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1448,
+            "z": -661,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "shipwreck",
+            "table": "chests/shipwreck_supply",
+            "x": -131,
+            "z": 46,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "shipwreck",
+            "table": "chests/shipwreck_supply",
+            "x": 181,
+            "z": 168,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "ruined_portal",
+            "table": "chests/ruined_portal",
+            "x": 16,
+            "z": 0,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1519,
+            "y": 66,
+            "z": 35,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 3,
+            "predicted": {
+              "arrow": 6
+            },
+            "real": {
+              "arrow": 6
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1517,
+            "y": 66,
+            "z": 41,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 9,
+            "predicted": {
+              "arrow": 9
+            },
+            "real": {
+              "arrow": 9
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1517,
+            "y": 65,
+            "z": 40,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 7,
+            "predicted": {
+              "iron_ingot": 1,
+              "diamond": 3
+            },
+            "real": {
+              "iron_ingot": 1,
+              "diamond": 3
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1510,
+            "y": 65,
+            "z": 41,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 3,
+            "predicted": {
+              "iron_ingot": 4,
+              "bone": 4,
+              "rotten_flesh": 7
+            },
+            "real": {
+              "bone": 4,
+              "iron_ingot": 4,
+              "rotten_flesh": 7
+            },
+            "result": "match"
+          },
+          {
+            "type": "pillager_outpost",
+            "table": "chests/pillager_outpost",
+            "x": 281,
+            "y": 84,
+            "z": -950,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 1,
+            "predicted": {
+              "carrot": 4,
+              "wheat": 3,
+              "potato": 3,
+              "dark_oak_log": 3,
+              "experience_bottle": 1,
+              "arrow": 11
+            },
+            "real": {
+              "wheat": 3,
+              "potato": 3,
+              "arrow": 11,
+              "carrot": 4,
+              "dark_oak_log": 3,
+              "experience_bottle": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "pillager_outpost",
+            "table": "chests/pillager_outpost",
+            "x": 857,
+            "y": 76,
+            "z": 2154,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 1,
+            "predicted": {
+              "carrot": 5,
+              "potato": 4,
+              "wheat": 4,
+              "dark_oak_log": 2,
+              "experience_bottle": 1,
+              "tripwire_hook": 1,
+              "arrow": 3,
+              "goat_horn": 1
+            },
+            "real": {
+              "wheat": 4,
+              "potato": 4,
+              "arrow": 3,
+              "dark_oak_log": 2,
+              "carrot": 5,
+              "goat_horn": 1,
+              "experience_bottle": 1,
+              "tripwire_hook": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "igloo",
+            "table": "chests/igloo_chest",
+            "x": 321,
+            "y": 59,
+            "z": 1156,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "wheat": 4,
+              "rotten_flesh": 1,
+              "apple": 3,
+              "coal": 1,
+              "gold_nugget": 1,
+              "golden_apple": 1
+            },
+            "real": {
+              "golden_apple": 1,
+              "coal": 1,
+              "gold_nugget": 1,
+              "wheat": 4,
+              "apple": 3,
+              "rotten_flesh": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "buried_treasure",
+            "table": "chests/buried_treasure",
+            "x": 761,
+            "y": 65,
+            "z": 409,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "heart_of_the_sea": 1,
+              "iron_ingot": 15,
+              "tnt": 3,
+              "gold_ingot": 3,
+              "diamond": 2,
+              "cooked_salmon": 6,
+              "copper_nautilus_armor": 1
+            },
+            "real": {
+              "iron_ingot": 15,
+              "cooked_salmon": 6,
+              "diamond": 2,
+              "gold_ingot": 3,
+              "tnt": 3,
+              "heart_of_the_sea": 1,
+              "copper_nautilus_armor": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "buried_treasure",
+            "table": "chests/buried_treasure",
+            "x": 1113,
+            "y": 46,
+            "z": 537,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "heart_of_the_sea": 1,
+              "iron_ingot": 8,
+              "gold_ingot": 2,
+              "tnt": 2,
+              "diamond": 2,
+              "prismarine_crystals": 2,
+              "emerald": 7,
+              "iron_spear": 1,
+              "cooked_cod": 2,
+              "cooked_salmon": 4
+            },
+            "real": {
+              "heart_of_the_sea": 1,
+              "iron_spear": 1,
+              "tnt": 2,
+              "cooked_cod": 2,
+              "iron_ingot": 8,
+              "emerald": 7,
+              "diamond": 2,
+              "gold_ingot": 2,
+              "prismarine_crystals": 2,
+              "cooked_salmon": 4
+            },
+            "result": "match"
+          },
+          {
+            "type": "ruined_portal",
+            "table": "chests/ruined_portal",
+            "x": -4,
+            "y": 72,
+            "z": -286,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 12,
+            "predicted": {
+              "golden_boots": 1,
+              "golden_helmet": 1,
+              "golden_apple": 1,
+              "obsidian": 2,
+              "lodestone": 1
+            },
+            "real": {
+              "lodestone": 1,
+              "golden_helmet": 1,
+              "golden_apple": 1,
+              "obsidian": 2,
+              "golden_boots": 1
+            },
+            "result": "match"
+          }
+        ]
+      }
+    },
+    {
+      "version": "1.21.11",
+      "height": {
+        "columns": 12544,
+        "exact": 10386,
+        "within1": 11886,
+        "median": 0,
+        "note": "Real height is the saved OCEAN_FLOOR heightmap (includes trees and structures), predicted is raw terrain."
+      },
+      "ores": {
+        "realDiamondBlocks": 1122,
+        "predictedPositions": 1450,
+        "realBlocksPredicted": 988,
+        "recall": 0.881
+      },
+      "loot": {
+        "predicted": 17,
+        "found": 10,
+        "structureNotGenerated": 4,
+        "itemMatches": 10,
+        "chests": 10,
+        "seedMatches": 10,
+        "details": [
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1452,
+            "z": -670,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1446,
+            "z": -668,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1447,
+            "z": -668,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1448,
+            "z": -661,
+            "result": "structure_not_generated"
+          },
+          {
+            "type": "shipwreck",
+            "table": "chests/shipwreck_supply",
+            "x": -131,
+            "z": 46,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "shipwreck",
+            "table": "chests/shipwreck_supply",
+            "x": 181,
+            "z": 168,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "ruined_portal",
+            "table": "chests/ruined_portal",
+            "x": 16,
+            "z": 0,
+            "result": "seed_not_found"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1519,
+            "y": 66,
+            "z": 35,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 3,
+            "predicted": {
+              "arrow": 2
+            },
+            "real": {
+              "arrow": 2
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple_dispenser",
+            "x": -1517,
+            "y": 66,
+            "z": 41,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 9,
+            "predicted": {
+              "arrow": 7
+            },
+            "real": {
+              "arrow": 7
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1517,
+            "y": 65,
+            "z": 40,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 7,
+            "predicted": {
+              "rotten_flesh": 12,
+              "bamboo": 4,
+              "bone": 6,
+              "iron_ingot": 3
+            },
+            "real": {
+              "bone": 6,
+              "bamboo": 4,
+              "rotten_flesh": 12,
+              "iron_ingot": 3
+            },
+            "result": "match"
+          },
+          {
+            "type": "jungle_pyramid",
+            "table": "chests/jungle_temple",
+            "x": -1510,
+            "y": 65,
+            "z": 41,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 3,
+            "predicted": {
+              "gold_ingot": 13,
+              "rotten_flesh": 5,
+              "bamboo": 3,
+              "bone": 4,
+              "wild_armor_trim_smithing_template": 2
+            },
+            "real": {
+              "bone": 4,
+              "bamboo": 3,
+              "rotten_flesh": 5,
+              "gold_ingot": 13,
+              "wild_armor_trim_smithing_template": 2
+            },
+            "result": "match"
+          },
+          {
+            "type": "pillager_outpost",
+            "table": "chests/pillager_outpost",
+            "x": 281,
+            "y": 84,
+            "z": -950,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 1,
+            "predicted": {
+              "potato": 12,
+              "dark_oak_log": 4,
+              "experience_bottle": 1,
+              "iron_ingot": 1,
+              "goat_horn": 1
+            },
+            "real": {
+              "experience_bottle": 1,
+              "potato": 12,
+              "goat_horn": 1,
+              "dark_oak_log": 4,
+              "iron_ingot": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "pillager_outpost",
+            "table": "chests/pillager_outpost",
+            "x": 857,
+            "y": 76,
+            "z": 2154,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 1,
+            "predicted": {
+              "potato": 8,
+              "wheat": 3,
+              "dark_oak_log": 2,
+              "arrow": 2,
+              "experience_bottle": 1,
+              "iron_ingot": 2
+            },
+            "real": {
+              "potato": 8,
+              "arrow": 2,
+              "wheat": 3,
+              "iron_ingot": 2,
+              "dark_oak_log": 2,
+              "experience_bottle": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "igloo",
+            "table": "chests/igloo_chest",
+            "x": 321,
+            "y": 59,
+            "z": 1156,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "stone_axe": 2,
+              "rotten_flesh": 2,
+              "golden_apple": 1
+            },
+            "real": {
+              "rotten_flesh": 2,
+              "golden_apple": 1,
+              "stone_axe": 2
+            },
+            "result": "match"
+          },
+          {
+            "type": "buried_treasure",
+            "table": "chests/buried_treasure",
+            "x": 761,
+            "y": 65,
+            "z": 409,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "heart_of_the_sea": 1,
+              "iron_ingot": 15,
+              "tnt": 3,
+              "gold_ingot": 3,
+              "diamond": 2,
+              "cooked_salmon": 6,
+              "copper_nautilus_armor": 1
+            },
+            "real": {
+              "cooked_salmon": 6,
+              "iron_ingot": 15,
+              "diamond": 2,
+              "gold_ingot": 3,
+              "tnt": 3,
+              "heart_of_the_sea": 1,
+              "copper_nautilus_armor": 1
+            },
+            "result": "match"
+          },
+          {
+            "type": "buried_treasure",
+            "table": "chests/buried_treasure",
+            "x": 1113,
+            "y": 46,
+            "z": 537,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 0,
+            "predicted": {
+              "heart_of_the_sea": 1,
+              "iron_ingot": 8,
+              "gold_ingot": 2,
+              "tnt": 2,
+              "diamond": 2,
+              "prismarine_crystals": 2,
+              "emerald": 7,
+              "iron_spear": 1,
+              "cooked_cod": 2,
+              "cooked_salmon": 4
+            },
+            "real": {
+              "heart_of_the_sea": 1,
+              "iron_spear": 1,
+              "tnt": 2,
+              "cooked_cod": 2,
+              "iron_ingot": 8,
+              "emerald": 7,
+              "diamond": 2,
+              "gold_ingot": 2,
+              "prismarine_crystals": 2,
+              "cooked_salmon": 4
+            },
+            "result": "match"
+          },
+          {
+            "type": "ruined_portal",
+            "table": "chests/ruined_portal",
+            "x": 2,
+            "y": 87,
+            "z": -280,
+            "seedMatch": true,
+            "itemsMatch": true,
+            "positionOffset": 8,
+            "predicted": {
+              "fire_charge": 2,
+              "clock": 1,
+              "obsidian": 1,
+              "flint_and_steel": 1
+            },
+            "real": {
+              "flint_and_steel": 1,
+              "fire_charge": 2,
+              "obsidian": 1,
+              "clock": 1
+            },
+            "result": "match"
+          }
+        ]
+      }
+    }
+  ]
+}

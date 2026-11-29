@@ -1,0 +1,72 @@
+{
+  "versions": [
+    {
+      "version": "1.20.6",
+      "pack": "blockwright_verify.zip",
+      "checks": 31,
+      "passed": 31,
+      "failed": [],
+      "loadErrors": [],
+      "notes": [
+        "Built for 1.20.6 (data version 3839, pack_format 41): plural folder names, {\"id\",\"count\"} results, {\"item\"}/{\"tag\"} ingredients.",
+        "Entity drops use a hidden advancement + function + loot table (vanilla loot tables are untouched): only player kills count, the item drops at the killer, and Looting does not change the chance.",
+        "Advancements without a parent are placed under minecraft:story/root (the Minecraft tab)."
+      ]
+    },
+    {
+      "version": "1.21.3",
+      "pack": "blockwright_verify.zip",
+      "checks": 31,
+      "passed": 31,
+      "failed": [],
+      "loadErrors": [],
+      "notes": [
+        "Built for 1.21.3 (data version 4082, pack_format 57): singular folder names, {\"id\",\"count\"} results, string ingredients.",
+        "Entity drops use a hidden advancement + function + loot table (vanilla loot tables are untouched): only player kills count, the item drops at the killer, and Looting does not change the chance.",
+        "Advancements without a parent are placed under minecraft:story/root (the Minecraft tab)."
+      ]
+    },
+    {
+      "version": "1.21.11",
+      "pack": "blockwright_verify.zip",
+      "checks": 31,
+      "passed": 31,
+      "failed": [],
+      "loadErrors": [],
+      "notes": [
+        "Built for 1.21.11 (data version 4671, data format 94.1): singular folder names, {\"id\",\"count\"} results, string ingredients.",
+        "Unverified: pack.mcmeta uses min_format/max_format (1.21.9+ style) plus pack_format for older readers; check the pack shows as compatible.",
+        "Entity drops use a hidden advancement + function + loot table (vanilla loot tables are untouched): only player kills count, the item drops at the killer, and Looting does not change the chance.",
+        "Advancements without a parent are placed under minecraft:story/root (the Minecraft tab)."
+      ]
+    },
+    {
+      "version": "26.2",
+      "pack": "blockwright_verify.zip",
+      "checks": 31,
+      "passed": 31,
+      "failed": [],
+      "loadErrors": [],
+      "notes": [
+        "Built for 26.2 (data version 4903, data format 107.1): singular folder names, {\"id\",\"count\"} results, string ingredients.",
+        "Unverified: pack.mcmeta uses min_format/max_format (1.21.9+ style) plus pack_format for older readers; check the pack shows as compatible.",
+        "Entity drops use a hidden advancement + function + loot table (vanilla loot tables are untouched): only player kills count, the item drops at the killer, and Looting does not change the chance.",
+        "Advancements without a parent are placed under minecraft:story/root (the Minecraft tab)."
+      ]
+    },
+    {
+      "version": "26.3",
+      "pack": "blockwright_verify.zip",
+      "checks": 31,
+      "passed": 31,
+      "failed": [],
+      "loadErrors": [],
+      "notes": [
+        "Built for 26.3 (data version 5023, data format 121.0): singular folder names, {\"id\",\"count\"} results, string ingredients.",
+        "Unverified: pack.mcmeta uses min_format/max_format (1.21.9+ style) plus pack_format for older readers; check the pack shows as compatible.",
+        "Entity drops use a hidden advancement + function + loot table (vanilla loot tables are untouched): only player kills count, the item drops at the killer, and Looting does not change the chance.",
+        "Advancements without a parent are placed under minecraft:story/root (the Minecraft tab)."
+      ]
+    }
+  ]
+}
